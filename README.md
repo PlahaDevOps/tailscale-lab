@@ -25,7 +25,7 @@ Laptop
 | Interface | `ens5` |
 | Subnet advertised | `172.31.32.0/20` |
 | Tailscale hostname | `lab-vpn` |
-| Exit IP | `3.134.106.76` |
+| Exit IP | `3.137.131.159` |
 
 ## How to replicate
 
@@ -38,7 +38,7 @@ See [docs/setup.md](docs/setup.md) for full step-by-step instructions.
 | Nodes | 3 × `c7i.8xlarge` | 1 × `c7i-flex.large` |
 | Subnet | `172.16.0.0/12` | `172.31.32.0/20` |
 | Exit node | Yes | Yes |
-| Outbound IP | `3.22.203.125` (NAT GW) | `3.134.106.76` (EC2 public IP) |
+| Outbound IP | `3.22.203.125` (NAT GW) | `3.137.131.159` (EC2 public IP) |
 | Auth | AWS Secrets Manager | Tailscale admin console |
 | Provisioned by | Terraform | Manual + scripts |
 
